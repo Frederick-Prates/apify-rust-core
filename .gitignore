@@ -1,0 +1,5 @@
+/target
+**/storage
+Cargo.lock
+.env
+*.log

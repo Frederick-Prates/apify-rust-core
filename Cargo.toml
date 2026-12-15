@@ -1,0 +1,16 @@
+[package]
+name = "apify-rust-core"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Lightweight, zero-overhead Rust runtime SDK for Apify Actors with Pay-Per-Event (PPE) billing, Named Key-Value Stores, and local storage emulation."
+repository = "https://github.com/Frederick-Prates/apify-rust-core"
+
+[dependencies]
+reqwest = { version = "0.12", default-features = false, features = ["json", "gzip", "brotli", "deflate", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "time", "sync", "fs"] }
+tracing = "0.1"
+uuid = { version = "1", features = ["v4"] }
